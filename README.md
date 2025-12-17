@@ -18,7 +18,7 @@ MarketAI is a user-friendly news research tool designed for effortless informati
 1.Clone this repository to your local machine using:
 
 ```bash
-  git clone https://github.com/Jkanishkha0305/End-to-End-LLM-Projects.git
+  https://github.com/pb0104/News-Research-Tool.git
 ```
 2.Navigate to the project directory:
 
