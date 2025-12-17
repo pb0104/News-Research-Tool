@@ -20,22 +20,18 @@ MarketAI is a user-friendly news research tool designed for effortless informati
 ```bash
   https://github.com/pb0104/News-Research-Tool.git
 ```
-2.Navigate to the project directory:
 
-```bash
-  cd PaLM_news_research_tool
-```
-3. Install the required dependencies using pip:
+2. Install the required dependencies using pip:
 
 ```bash
   pip install -r requirements.txt
 ```
-4.Set up your OpenAI API key by creating a .env file in the project root and adding your API
+3. Set up your OpenAI API key by creating a .env file in the project root and adding your API
 
 ```bash
   OPENAI_API_KEY=your_api_key_here
 ```
-5.Acquire an api key through makersuite.google.com and put it in .env file
+4. Acquire an api key through makersuite.google.com and put it in .env file
 
 ```bash
   GOOGLE_API_KEY="your_api_key_here"
